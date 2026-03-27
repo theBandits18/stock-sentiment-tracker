@@ -54,6 +54,8 @@ requirements.txt
 
 The backend runs at `http://127.0.0.1:8000`.
 
+For deployment, the backend is pinned to Python `3.12.9` to avoid SciPy build issues on newer default platform runtimes.
+
 ## Frontend Setup
 
 1. Open a second terminal and install frontend dependencies:
@@ -96,6 +98,14 @@ This repo includes a [render.yaml](./render.yaml) blueprint for the FastAPI back
    ```
 
 5. Deploy the service and copy the Render backend URL.
+
+If you created the Render service manually instead of from the blueprint, set:
+
+```text
+PYTHON_VERSION=3.12.9
+```
+
+This matters because newer Render defaults can use Python `3.14.x`, which may cause `scipy` to build from source and fail with missing Fortran compiler errors.
 
 ## Deploy Frontend on Vercel
 
