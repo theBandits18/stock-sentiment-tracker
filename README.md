@@ -43,7 +43,7 @@ requirements.txt
 2. Install dependencies:
 
    ```powershell
-   pip install -r ..\requirements.txt
+   pip install -r requirements.txt
    ```
 
 3. Start the FastAPI server:
@@ -83,7 +83,7 @@ This repo includes a [render.yaml](./render.yaml) blueprint for the FastAPI back
 
    ```text
    Root Directory: backend
-   Build Command: pip install -r ../requirements.txt
+   Build Command: pip install -r requirements.txt
    Start Command: uvicorn app.main:app --host 0.0.0.0 --port $PORT
    Health Check Path: /health
    ```
